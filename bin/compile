@@ -154,7 +154,7 @@ cmn::task::finish
 cmn::step::start "Configuring"
 
 cmn::task::start "Setting up clustering"
-cp "${buildpack_dir:?}/vendor/cache-ispn.xml" "${keycloak_dir}/conf/"
+cp "${buildpack_dir:?}/resources/cache-ispn.xml" "${keycloak_dir}/conf/"
 cmn::task::finish
 
 # -----------------------------------------------------------------------------
@@ -164,7 +164,7 @@ cmn::step::start "Building environment"
 mkdir --parents "${build_dir:?}/.profile.d"
 
 cmn::task::start "Setting up environment"
-cp "${buildpack_dir:?}/vendor/profile.d/050-keycloak.sh" \
+cp "${buildpack_dir:?}/resources/profile.d/050-keycloak.sh" \
 	"${build_dir:?}/.profile.d/"
 cmn::task::finish
 
