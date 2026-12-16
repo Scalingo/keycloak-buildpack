@@ -19,8 +19,8 @@ version="${KEYCLOAK_VERSION:-$( cmn::inventory::get_default "${inventory}" )}"
 if [[ -z "${version}" ]]; then
 	cmn::main::fail 1 <<- EOM
 		Unable to determine which version of Keycloak to deploy.
-		It seems like there's no default version in the inventory file either,
-		which isn't OK.
+		No version was specified, and no default version is set in the
+		inventory file.
 
 		Please:
 		1. Set KEYCLOAK_VERSION environment variable to the desired value, and
@@ -133,8 +133,8 @@ if ! cmn::file::validate_checksum "${cache_file}" "${archive_checksum}"; then
 		  Please check upstream for a potential explanation and make sure it's
 		  still trustable.
 
-		In all cases, the cached archive has been removed to force a new
-		download during the next deployment attempt.
+		The cached archive has been removed. Please trigger a new deployment to
+		download a fresh copy.
 
 		Aborting.
 	EOM
