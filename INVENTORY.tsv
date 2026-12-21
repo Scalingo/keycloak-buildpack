@@ -1,6 +1,6 @@
 Version	URL	Checksum	Default?
-26.8.3	https://github.com/keycloak/keycloak/releases/download/26.8.3/keycloak-26.8.3.tar.gz	sha256:93c1f35fe34d210332c54f16ce7feb6e01b4da456baa5d6700d18125b98e2641	default
+26.8.4	https://github.com/keycloak/keycloak/releases/download/26.8.4/keycloak-26.8.4.tar.gz	sha256:2668ac3b86df262d3ee1356ab90610606d2648ef7f0cce7b718d62be52e9f9cd	default
+26.8.3	https://github.com/keycloak/keycloak/releases/download/26.8.3/keycloak-26.8.3.tar.gz	sha256:93c1f35fe34d210332c54f16ce7feb6e01b4da456baa5d6700d18125b98e2641	
 26.8.2	https://github.com/keycloak/keycloak/releases/download/26.8.2/keycloak-26.8.2.tar.gz	sha256:dd124787283918bc597628887168333465ee2a811a389e0003569e52be7e487f	
 26.8.1	https://github.com/keycloak/keycloak/releases/download/26.8.1/keycloak-26.8.1.tar.gz	sha256:4e2740b181faa2ea623a1c2ecf00855935311e546046e2f857615a47ed24cbe8	
 26.8.0	https://github.com/keycloak/keycloak/releases/download/26.8.0/keycloak-26.8.0.tar.gz	sha256:9e41da899f838a58cd510fc98ed4f7cadc715aed5683e42aca20a0c9a2a3980a	
-26.7.5	https://github.com/keycloak/keycloak/releases/download/26.7.5/keycloak-26.7.5.tar.gz	sha256:87d680d13cf4600d232ca0433a2553c57ebf03e56f7718fc0d03a1a8705497c8	
